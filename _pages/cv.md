@@ -49,8 +49,8 @@ Grants as PI or Co-PI
 
 Student research mentorship awards
 ------
-* Faculty-Student Collaborative Summer Research Award, Dominican University, 2026 (faculty researcher and mentor)
-* URSCI Summer Scholar Grant, Dominican University, 2025 (faculty mentor)
+* Faculty-Student Collaborative Summer Research Award, Dominican University, 2026 (faculty researcher and mentor; student collaborator Cynthia Nunez)
+* URSCI Summer Scholar Grant, Dominican University, 2025 (faculty mentor; student collaborator John Contreras)
 
 Funded research collaborations
 ------

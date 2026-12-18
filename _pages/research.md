@@ -37,8 +37,8 @@ Grants
 
 **Student research mentorship awards**
 
-* **Faculty-Student Collaborative Summer Research Award, Dominican University**, 2026. Faculty researcher and mentor. *Patient Tutor or Academic Shortcut? Investigating Undergraduate GenAI Workflows.*
-* **URSCI Summer Scholar Grant, Dominican University**, 2025. Faculty mentor. *Does Money Buy Wins? Analyzing the Impact of Budget Size on Division I Men's Volleyball Program Success.*
+* **Faculty-Student Collaborative Summer Research Award, Dominican University**, 2026. Faculty researcher and mentor, with student collaborator Cynthia Nunez. *Patient Tutor or Academic Shortcut? Investigating Undergraduate GenAI Workflows.*
+* **URSCI Summer Scholar Grant, Dominican University**, 2025. Faculty mentor, with student collaborator John Contreras. *Does Money Buy Wins? Analyzing the Impact of Budget Size on Division I Men's Volleyball Program Success.*
 
 **Funded research collaborations (research assistant, University of South Carolina)**
 
