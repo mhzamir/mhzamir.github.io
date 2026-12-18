@@ -1,0 +1,92 @@
+---
+layout: archive
+title: "CV"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+
+{% include base_path %}
+
+Education
+======
+* PhD, Information Science, University of South Carolina, 2017
+* MA, Library and Information Science, University of Dhaka, Bangladesh, 2009
+* BA, Library and Information Science, University of Dhaka, Bangladesh, 2007
+
+Positions
+======
+* Associate Professor and Director of Informatics, School of Information Studies, Dominican University, 2017 to present
+* Adjunct Faculty, San José State University
+* Adjunct Faculty, Chicago State University
+* Editor, *World Libraries*, Dominican University, 2018 to present
+* Data Science Fellow, LEADING Project, Metadata Research Center, Drexel University, 2022 to 2023
+* Graduate Research and Teaching Assistant, School of Library and Information Science, University of South Carolina, 2011 to 2017
+
+Publications
+======
+  <ul>{% for post in site.publications reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+
+Grants
+======
+* U.S. Department of Education, MSEIP, 2022, $750,000 (Co-PI)
+* Dominican University Faculty Development Summer Research Grant, 2022 (PI)
+* Dominican University Faculty Development Summer Research Grant, 2021 (PI)
+* Dominican University Academic Technology and Facilities Grant, 2018
+* SPARC Graduate Research Grant, University of South Carolina, 2016 (PI)
+
+Teaching
+======
+
+Dominican University: Informatics (undergraduate)
+------
+* **INF 120** Foundations of Information Technology, with lab
+* **INF 160** Introduction to Data Science
+* **INF 200** Cybersecurity Informatics
+* **INF 210** Foundations of Health Informatics
+* **INF 440** Special Topics in Informatics
+* **INF 453** Information Architecture and Content Strategy
+* **INF 480** Capstone Experience
+
+Dominican University: graduate
+------
+* **IM 940** Advanced Seminar: Data Management Theory (PhD)
+* **IM 760** Human Computer Interaction
+* **IM / LIS 780** Introduction to Information Security
+* **IM 784 / LIS 794** Foundations of Health Informatics
+* **IM 785** Information Privacy
+* **LIS 701** Core Values, Ethics, and Issues in the Library and Information Professions
+* **LIS 749** Crisis Informatics
+* **LIS 753** Internet Fundamentals and Web Design
+
+Other institutions
+------
+* **San José State University**, adjunct faculty
+* **Chicago State University**, adjunct faculty
+* **University of South Carolina**, 2012 to 2017: SLIS 707 Organization and Information Retrieval; SLIS 301 Information Storage and Retrieval; SLIS 420 Communication and Information Transfer; SLIS 430 User-Centered Information Architecture
+
+Service
+======
+* Reviewer, *Harvard Kennedy School Misinformation Review*
+* Advisory Board Member, *Libri: International Journal of Libraries and Information Studies*
+* Reviewer, ASIS&T Annual Meeting
+* Chair, ASIS&T Special Interest Group on International Information Issues, 2017 to 2018
+* Jury Member, ALISE Leadership Award Committee, 2017 to 2020
+* Faculty Senate committees and School of Information Studies Curriculum and PhD Advisory Committees, Dominican University
+
+Honors and fellowships
+======
+* Data Science Fellow, LEADING Project, Metadata Research Center, Drexel University, 2022
+* Certificate in Teaching STEM in Hispanic-Serving Institutions, ESCALA Education, 2021
+* ASIS&T New Leader Award, 2015
+* Future Faculty Fellow, Center for Teaching Excellence, University of South Carolina, 2015
+* Cultural Heritage Informatics Fellow (IMLS funded), University of South Carolina, 2011 to 2014
+* Opportunity Grant Fellow, EducationUSA, U.S. Department of State, 2011
+
+Memberships
+======
+* Association for Information Science and Technology (ASIS&T)
+* Association for Library and Information Science Education (ALISE)
