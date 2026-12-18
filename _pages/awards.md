@@ -23,6 +23,13 @@ Fellowships
 
 Certifications and digital badges
 ======
+* Google AI Professional Certificate, Google (Coursera, with Credly badges), December 2026
+  * Google AI
+  * AI for App Building
+  * AI for Data Analysis
+  * AI for Content Creation
+  * AI for Writing and Communicating
+  * AI for Research and Insights
 * IBM SkillsBuild digital badges (Credly), December 2026
   * Artificial Intelligence Fundamentals
   * Responsible AI and Risk Management
