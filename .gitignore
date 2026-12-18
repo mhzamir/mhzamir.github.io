@@ -23,4 +23,4 @@ package-lock.json
 .DS_Store
 
 # Ignore the main.min.js since it should be built as part of jekyll-build.yml
-assets/js/main.min.js
+# assets/js/main.min.js (tracked: site uses the classic Pages build)
