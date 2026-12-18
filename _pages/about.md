@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Associate Professor and Director of Informatics in the School of Information Studies at Dominican University in River Forest, Illinois. I also teach as adjunct faculty at San José State University and Chicago State University.
+I am an Associate Professor and Director of Informatics in the School of Information Studies at Dominican University in River Forest, Illinois. I have also taught graduate and undergraduate courses at San José State University and Chicago State University.
 
 I study how information moves through social media and AI systems, and how people can use those systems well. My work covers misinformation, recommendation algorithms on platforms such as TikTok, social network analysis, cybersecurity, and data science education. My background spans informatics, information management, and library and information science.
 

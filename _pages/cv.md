@@ -18,8 +18,6 @@ Education
 Positions
 ======
 * Associate Professor and Director of Informatics, School of Information Studies, Dominican University, 2017 to present
-* Adjunct Faculty, San José State University
-* Adjunct Faculty, Chicago State University
 * Editor, *World Libraries*, Dominican University, 2018 to present
 * Data Science Fellow, LEADING Project, Metadata Research Center, Drexel University, 2022 to 2023
 * Principal Operations Analyst (Crime and Data Analytics), Chicago Police Department, July to December 2022
@@ -84,8 +82,8 @@ Dominican University: graduate
 
 Other institutions
 ------
-* **San José State University**, adjunct faculty
-* **Chicago State University**, adjunct faculty
+* **San José State University**, courses taught as adjunct faculty
+* **Chicago State University**, courses taught as adjunct faculty
 * **University of South Carolina**, 2012 to 2017: SLIS 707 Organization and Information Retrieval; SLIS 301 Information Storage and Retrieval; SLIS 420 Communication and Information Transfer; SLIS 430 User-Centered Information Architecture
 
 Service
