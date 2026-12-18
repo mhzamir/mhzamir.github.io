@@ -27,9 +27,21 @@ Social network analysis, social media data collection and text analysis, machine
 
 Grants
 ------
-* **U.S. Department of Education, Minority Science and Engineering Improvement Program (MSEIP)**, 2022, $750,000. Co-PI. *Building the Digital Bridge to Emerging Careers for Women and Underrepresented Minority Students through Technology-Driven Instruction.*
-* **Dominican University Faculty Development Summer Research Grant**, 2022. PI. *Effectiveness of Library Guides for Fact-Checking to Fight Misinformation.*
-* **Dominican University Faculty Development Summer Research Grant**, 2021. PI. *Diffusion of Conspiracy Theories on Twitter during the 2020 US Presidential Election.*
+**Grants as PI or Co-PI**
+
+* **U.S. Department of Education, Minority Science and Engineering Improvement Program (MSEIP)**, 2022, $750,000 total project funding. Co-PI. *Building the Digital Bridge to Emerging Careers for Women and Underrepresented Minority Students through Technology-Driven Instruction.*
+* **Dominican University Faculty Development Summer Research Grant**, 2022, $3,000. PI. *Effectiveness of Library Guides for Fact-Checking to Fight Misinformation.*
+* **Dominican University Faculty Development Summer Research Grant**, 2021, $3,000. PI. *Diffusion of Conspiracy Theories on Twitter during the 2020 US Presidential Election.*
 * **Dominican University Academic Technology and Facilities Grant**, 2018. Equipment for teaching and research.
-* **SPARC Graduate Research Grant, University of South Carolina**, 2016. PI. *Anatomy of Social Media Movement: Sentiment, Network, and Diffusion Analysis.*
-* **University of South Carolina research funds**, 2013 to 2015. Research assistant on projects on public libraries during the 2015 South Carolina flooding, task-based retrieval systems, and the unconscious in information retrieval.
+* **Support to Promote Advancement of Research and Creativity (SPARC) Graduate Research Grant, University of South Carolina**, 2016, $5,000. PI. *Anatomy of Social Media Movement: Sentiment, Network, and Diffusion Analysis.*
+
+**Student research mentorship awards**
+
+* **Faculty-Student Collaborative Summer Research Award, Dominican University**, 2026. Faculty researcher and mentor. *Patient Tutor or Academic Shortcut? Investigating Undergraduate GenAI Workflows.*
+* **URSCI Summer Scholar Grant, Dominican University**, 2025. Faculty mentor. *Does Money Buy Wins? Analyzing the Impact of Budget Size on Division I Men's Volleyball Program Success.*
+
+**Funded research collaborations (research assistant, University of South Carolina)**
+
+* **South Carolina Catastrophic Flooding Fund**, 2015, $17,000 project funding. *Roles of Public Libraries During a Natural Disaster: How Do Information, Technology and User Support Add Value to Communities.*
+* **Advanced Support for Innovative Research Excellence (ASPIRE) Fund**, 2014, $5,000 project funding. *STARS: Supporting Task Accomplishment Retrieval Systems.*
+* **Advanced Support for Innovative Research Excellence (ASPIRE) Fund**, 2013, $5,000 project funding. *Role of Unconscious in Information Retrieval.*

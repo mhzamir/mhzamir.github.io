@@ -32,11 +32,24 @@ Publications
 
 Grants
 ======
-* U.S. Department of Education, MSEIP, 2022, $750,000 (Co-PI)
-* Dominican University Faculty Development Summer Research Grant, 2022 (PI)
-* Dominican University Faculty Development Summer Research Grant, 2021 (PI)
+Grants as PI or Co-PI
+------
+* U.S. Department of Education, MSEIP, 2022, $750,000 total project funding (Co-PI)
+* Dominican University Faculty Development Summer Research Grant, 2022, $3,000 (PI)
+* Dominican University Faculty Development Summer Research Grant, 2021, $3,000 (PI)
 * Dominican University Academic Technology and Facilities Grant, 2018
-* SPARC Graduate Research Grant, University of South Carolina, 2016 (PI)
+* SPARC Graduate Research Grant, University of South Carolina, 2016, $5,000 (PI)
+
+Student research mentorship awards
+------
+* Faculty-Student Collaborative Summer Research Award, Dominican University, 2026 (faculty researcher and mentor)
+* URSCI Summer Scholar Grant, Dominican University, 2025 (faculty mentor)
+
+Funded research collaborations
+------
+* South Carolina Catastrophic Flooding Fund, University of South Carolina, 2015, $17,000 project funding (research assistant)
+* ASPIRE Fund, University of South Carolina, 2014, $5,000 project funding (research assistant)
+* ASPIRE Fund, University of South Carolina, 2013, $5,000 project funding (research assistant)
 
 Teaching
 ======
