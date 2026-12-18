@@ -22,6 +22,12 @@ Positions
 * Adjunct Faculty, Chicago State University
 * Editor, *World Libraries*, Dominican University, 2018 to present
 * Data Science Fellow, LEADING Project, Metadata Research Center, Drexel University, 2022 to 2023
+* Principal Operations Analyst (Crime and Data Analytics), Chicago Police Department, July to December 2022
+  * Built Tableau dashboards to meet federal Consent Decree data reporting requirements
+  * Analyzed emerging crime and disorder patterns to inform department deployment
+  * Designed methods to evaluate whether department programs and initiatives met their goals
+  * Led senior accountability reviews of crime analysis and deployment across Strategic Decision Support Centers
+  * Partnered with operational, administrative and City agency teams to source and validate data
 * Graduate Research and Teaching Assistant, School of Library and Information Science, University of South Carolina, 2011 to 2017
 
 Publications
