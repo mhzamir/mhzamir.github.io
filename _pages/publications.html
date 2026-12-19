@@ -9,30 +9,17 @@ author_profile: true
 {% assign pubs = site.publications | sort: "date" | reverse %}
 
 <style>
-  .pub-years { margin: 0 0 1.5em; font-size: 0.9em; }
-  .pub-years a { margin-right: 0.6em; white-space: nowrap; }
-  .pub-year { margin-top: 1.4em; padding-bottom: 0.2em; border-bottom: 1px solid var(--global-border-color); }
-  .pub-list { list-style: none; margin: 0; padding: 0; }
-  .pub-item { margin: 0 0 1em; line-height: 1.5; }
+  .pub-list { list-style: none; margin: 1em 0 0; padding: 0; }
+  .pub-item { margin: 0 0 1.1em; padding-bottom: 1.1em; line-height: 1.5; border-bottom: 1px solid var(--global-border-color); }
+  .pub-item:last-child { border-bottom: 0; }
   .pub-type { display: inline-block; font-size: 0.75em; font-weight: bold; text-transform: uppercase; letter-spacing: 0.03em; padding: 0.05em 0.5em; margin-right: 0.4em; border: 1px solid var(--global-border-color); border-radius: 4px; }
   .pub-links { font-size: 0.85em; white-space: nowrap; }
 </style>
 
 <p>{{ pubs.size }} publications and presentations, newest first.{% if site.author.googlescholar %} You can also find my work on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.{% endif %}</p>
 
-<p class="pub-years">Jump to:
-{% assign last_year = "" %}{% for post in pubs %}{% assign y = post.date | date: "%Y" %}{% if y != last_year %}<a href="#y{{ y }}">{{ y }}</a>{% assign last_year = y %}{% endif %}{% endfor %}
-</p>
-
-{% assign current_year = "" %}
+<ul class="pub-list">
 {% for post in pubs %}
-  {% assign y = post.date | date: "%Y" %}
-  {% if y != current_year %}
-    {% unless forloop.first %}</ul>{% endunless %}
-    <h2 id="y{{ y }}" class="pub-year">{{ y }}</h2>
-    <ul class="pub-list">
-    {% assign current_year = y %}
-  {% endif %}
   {% case post.category %}
     {% when "manuscripts" %}{% assign ptype = "Journal article" %}
     {% when "books" %}{% assign ptype = "Book chapter" %}
