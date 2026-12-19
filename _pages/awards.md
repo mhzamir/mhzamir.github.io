@@ -37,6 +37,18 @@ Certifications and digital badges
   * Human-AI Collaborative Planning
 * Government Analytics certification, World Bank Group Institute for Economic Development, December 2026
 * Introduction to Behavioral Science in Public Policy certification, World Bank Group Institute for Economic Development, December 2026
+* AWS Certified AI Practitioner, Amazon Web Services
+* AWS Certified Cloud Practitioner, Amazon Web Services
+* Machine Learning University (MLU) Credential, Amazon Web Services
 * AWS Skills Centers, Becoming an AI Practitioner, Part 1: Introduction to AI and Part 2: Introduction to Generative AI, Amazon Web Services, October 2026
 * 5-Day AI Agents Intensive Course with Google, Kaggle, June 2026
+* Certification in Effective Teaching, Association of College and University Educators (ACUE)
+* Online Teaching Certification, Chicago State University (CTRE)
+* Course Design Essentials Certification Badge, Chicago State University (CTLI)
 * Certificate in Teaching STEM in Hispanic-Serving Institutions, ESCALA Education, 2021
+
+Professional development courses
+======
+* Data Science for Managers 2023 Bootcamp, Session 2
+* R Programming for Beginners: Exploring R Vectors
+* GCP Data Engineer Pro: Google Machine Learning and AI
