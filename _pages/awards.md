@@ -39,7 +39,7 @@ Certifications and digital badges
 * Introduction to Behavioral Science in Public Policy certification, World Bank Group Institute for Economic Development, December 2026
 * AWS Certified AI Practitioner, Amazon Web Services
 * AWS Certified Cloud Practitioner, Amazon Web Services
-* Machine Learning University (MLU) Credential, Amazon Web Services
+* Amazon Machine Learning University (MLU) Credential, Amazon Web Services
 * AWS Skills Centers, Becoming an AI Practitioner, Part 1: Introduction to AI and Part 2: Introduction to Generative AI, Amazon Web Services, October 2026
 * 5-Day AI Agents Intensive Course with Google, Kaggle, June 2026
 * Certification in Effective Teaching, Association of College and University Educators (ACUE)
